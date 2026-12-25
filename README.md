@@ -807,3 +807,6 @@ significant runtime difference between those two approaches.
 # LICENSE
 
 MIT. See [LICENSE](https://github.com/peak/s5cmd/blob/master/LICENSE).
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M2 -->
